@@ -1,0 +1,15 @@
+{
+	"name": "aravindh",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "bc44c342-234e-436b-8674-60104b146dae",
+		"tenantId": "a8f03817-ff73-41ca-b2f3-99141c76ac30"
+	}
+}
